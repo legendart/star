@@ -1,13 +1,5 @@
 [
   {
-    "title": "올해 최고 시청률인데…아이유, 변우석 불참 선수 친 ‘MBC 연기대상’ 홀로 참석할까",
-    "link": "https://m.newsen.com/news_view.php?uid=202612071444230310",
-    "pubDate": "Mon, 07 Dec 2026 06:12:24 GMT",
-    "source": "뉴스엔",
-    "domain": "m.newsen.com",
-    "thumb": null
-  },
-  {
     "title": "변우석은 팬미팅, 아이유는 월드투어..'21세기 대군부인', '연기대상' 계륵 전락 [Oh!쎈 이슈]",
     "link": "https://www.osen.co.kr/article/G1112919834",
     "pubDate": "Sun, 06 Dec 2026 06:19:00 GMT",
@@ -22,6 +14,14 @@
     "source": "조선일보",
     "domain": "chosun.com",
     "thumb": "https://www.chosun.com/resizer/v2/MI4DAOBRG4ZGMOLEGBSDGMJTMU.jpg?auth=f733df65467d9ab6d4b08ef74c63610e8faf8b2a0ebe49dec1f29f815bb6c14d&amp;width=650&amp;height=341&amp;smart=true"
+  },
+  {
+    "title": "아이유♥변우석·서강준♥안은진, 대박일 줄 알았는데 폭망 로맨스[Oh!쎈 이슈]",
+    "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/05/GYYWIZJQHE2DAZBVMU3WENJZGE/",
+    "pubDate": "Sat, 05 Dec 2026 12:51:00 GMT",
+    "source": "Chosunbiz",
+    "domain": "biz.chosun.com",
+    "thumb": "https://biz.chosun.com/resizer/v2/GE2TGYRUGE4DGNBZGM4GIMTCGA.jpg?auth=c89b9f408202c954b31070c0355bfda81e1c2fffd352b15f9691d5edf087bfb7&amp;width=650&amp;height=341&amp;smart=true"
   },
   {
     "title": "안성 우방아이유쉘어린이집, 5년째 사랑의 라면 나눔 실천",
@@ -96,14 +96,6 @@
     "thumb": "https://pimg.mk.co.kr/news/cms/202612/02/news-p.v1.20261202.04c9583439d545d7bc4dbf2418c58f09_R.jpg"
   },
   {
-    "title": "오마이걸 승희, 아이유 곡 커버로 청아한 음색…연말 분위기 물씬",
-    "link": "https://www.donga.com/news/Entertainment/article/all/20261202/135127030/1",
-    "pubDate": "Tue, 01 Dec 2026 23:45:59 GMT",
-    "source": "동아일보",
-    "domain": "donga.com",
-    "thumb": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135127031.1.jpg"
-  },
-  {
     "title": "‘간첩설’ 유포자 끝까지 쫓는 아이유…악플러 항소심도 집행유예",
     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395555",
     "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
@@ -118,14 +110,6 @@
     "source": "YTN",
     "domain": "ytn.co.kr",
     "thumb": "https://image.ytn.co.kr/general/jpg/2026/1124/202611241744336068_t.jpg"
-  },
-  {
-    "title": "아이유, 내년 새 월드투어…女 솔로 가수 최초 도쿄돔 입성",
-    "link": "https://www.yna.co.kr/view/AKR20261124141700005",
-    "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-    "source": "연합뉴스",
-    "domain": "yna.co.kr",
-    "thumb": "https://img8.yna.co.kr/etc/inner/KR/2026/11/24/AKR20261124141700005_01_i_P4.jpg"
   },
   {
     "title": "아이유, 케이팝 여성 솔로 가수 최초 도쿄돔 선다…4월7~8일 이틀간",
@@ -144,12 +128,12 @@
     "thumb": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202611/24/e0da192f-b695-46bf-a576-566cd6a86705.jpg"
   },
   {
-    "title": "아이유, K팝 여성 솔로 가수 최초 '도쿄돔' 입성",
-    "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6868014_37012.html",
+    "title": "아이유, 내년 새 월드투어…女 솔로 가수 최초 도쿄돔 입성",
+    "link": "https://www.yna.co.kr/view/AKR20261124141700005",
     "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-    "source": "MBC 뉴스",
-    "domain": "imnews.imbc.com",
-    "thumb": "https://image.imnews.imbc.com/replay/2026/nwtoday/article/__icsFiles/afieldfile/2026/11/24/today_20261124_065220_2_19_Large.jpg"
+    "source": "연합뉴스",
+    "domain": "yna.co.kr",
+    "thumb": "https://img8.yna.co.kr/etc/inner/KR/2026/11/24/AKR20261124141700005_01_i_P4.jpg"
   },
   {
     "title": "아이유, 한국 여자 솔로 가수 최초 ‘도쿄돔’ 공연",
@@ -158,6 +142,14 @@
     "source": "KBS 뉴스",
     "domain": "news.kbs.co.kr",
     "thumb": "http://news.kbs.co.kr/data/news/title_image/newsmp4/newsplaza_p1/2026/11/24/270_8720676.jpg"
+  },
+  {
+    "title": "아이유, K팝 여성 솔로 가수 최초 '도쿄돔' 입성",
+    "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6868014_37012.html",
+    "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+    "source": "MBC 뉴스",
+    "domain": "imnews.imbc.com",
+    "thumb": "https://image.imnews.imbc.com/replay/2026/nwtoday/article/__icsFiles/afieldfile/2026/11/24/today_20261124_065220_2_19_Large.jpg"
   },
   {
     "title": "아이유, 한국 여성 솔로 가수 최초 日 도쿄돔 단독 콘서트",
@@ -176,20 +168,12 @@
     "thumb": "https://images.khan.co.kr/article/2026/11/23/news-p.v1.20261123.ae51eed502cd41b88858ae77ebdf33c8_P1.jpg"
   },
   {
-    "title": "아이유, 韓 여성 솔로 최초 도쿄돔 입성…2027 월드투어 확정 - 스타투데이",
-    "link": "https://www.mk.co.kr/news/hot-issues/12215815",
-    "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "source": "매일경제",
-    "domain": "mk.co.kr",
-    "thumb": "https://pimg.mk.co.kr/news/cms/202611/23/news-p.v1.20261123.b09fc6eeb7844cd08f8bd0869108da97_R.jpg"
-  },
-  {
-    "title": "아이유, 2027년 새 월드투어 개최…女 솔로 최초 '도쿄돔' 입성",
-    "link": "https://www.newspim.com/news/view/20261123000073",
-    "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "source": "뉴스핌",
-    "domain": "newspim.com",
-    "thumb": "https://img.newspim.com/news/2026/11/23/2611230832530450_545_tc.jpg"
+    "title": "아이유, 건강 문제 딛고 3년 만에 월드투어…韓 여성 솔로 최초 도쿄돔 입성",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZREptTDVuQjlwMWFqeXhQN2JEUmNEei1DTTlLQXViRXdmR0NqQlBVYkR3eXJaX2lVTmdZWXVsNUE5RmtIbGJBUGgwQlMwZ1VlZHN4Q3R0ekRTV3B0Y0ZxdDVnbVpWc3pNSXhKcG9B?oc=5",
+    "pubDate": "Mon, 23 Nov 2026 02:00:20 GMT",
+    "source": "알파경제",
+    "domain": "news.google.com",
+    "thumb": null
   },
   {
     "title": "아이유, 내년 1월 방콕서 2027 월드투어 포문… K팝 여성 솔로 최초 도쿄돔 입성",
@@ -206,14 +190,6 @@
     "source": "이투데이",
     "domain": "etoday.co.kr",
     "thumb": "https://img.etoday.co.kr/pto_db/2026/11/20261123081833_2421706_1200_800.jpg"
-  },
-  {
-    "title": "아이유 맞아? 사이보그인 줄…2000년대 美하이틴 여주로 파격 변신",
-    "link": "https://www.chosun.com/entertainments/broadcast/2026/11/12/MM4DIMDBGVTGIZTEGIZDGYZSG4/",
-    "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "source": "조선일보",
-    "domain": "chosun.com",
-    "thumb": "https://www.chosun.com/resizer/v2/GBRDSZJQGY2TKNRVGY3GCMTGGY.jpg?auth=17c510bde7d7903928d68e46138c47d17a65e8ee84fb88c0bffc572cc99aa575&amp;width=600&amp;height=315&amp;smart=true"
   },
   {
     "title": "아이유 ‘표절·중국 국적설’ 악플러 113일 만에 잡는다",
@@ -264,12 +240,44 @@
     "thumb": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/09/30/134762783.1.jpg"
   },
   {
+    "title": "아이유, 데뷔 기념일 맞아 '아이유애나' 이름으로 2억원 기부",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wNk1JQmg3QXFjak1mUjc5S3FOdnF2eVZBS3ZRR1lFYnZCODVTVjBsbmZ0ZXRORXMwZThFMEtUQUMxR2JmX2JSd0JMM19MSVkyb1dsR0ZsVTg5Mm_SAWBBVV95cUxQTmFJSVlLUWZCc1FWSndLTXZUVW5Jbmx4cDdwZGZwLVFaOGpQQXhpSnJNY1ZvamttS1haNEZ1STFVSnVUWENHTFVSSmswaWZKZTJDXzBIT1Vsc1lsemtUckM?oc=5",
+    "pubDate": "Fri, 18 Sep 2026 07:00:00 GMT",
+    "source": "연합뉴스",
+    "domain": "news.google.com",
+    "thumb": null
+  },
+  {
+    "title": "아이유 콘서트 실황 영화 상영회에 아이유 본인이 등장한다",
+    "link": "https://www.elle.co.kr/article/1909875",
+    "pubDate": "Wed, 16 Sep 2026 07:00:00 GMT",
+    "source": "엘르 코리아 │ ELLE KOREA",
+    "domain": "elle.co.kr",
+    "thumb": "https://www.elle.co.kr/resources/online/thumbnail/hf/2026/09/16/0d53bf90-7e90-490e-b0a9-11a4c033dffd.jpg"
+  },
+  {
     "title": "\"유인나에게\"…아이유, 음원차트 싹쓸이 속 절친 위한 노래 화제",
     "link": "https://www.ytn.co.kr/_sn/0117_202609111513053771",
     "pubDate": "Fri, 11 Sep 2026 07:00:00 GMT",
     "source": "YTN",
     "domain": "ytn.co.kr",
     "thumb": "https://image.ytn.co.kr/general/jpg/2026/0911/202609111513053771_t.jpg"
+  },
+  {
+    "title": "이관개방증으로 활동 중단한 아이유가 '큰 거' 갖고 돌아왔다",
+    "link": "https://www.elle.co.kr/article/1909152",
+    "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
+    "source": "엘르 코리아 │ ELLE KOREA",
+    "domain": "elle.co.kr",
+    "thumb": "https://www.elle.co.kr/resources/online/thumbnail/hf/2026/09/04/28f869c3-2117-4ac8-a1a8-61817013702c.jpg"
+  },
+  {
+    "title": "‘컴백’ 아이유, 우주인으로 변신 ‘몽환적 비주얼’",
+    "link": "https://news.jtbc.co.kr/article/NB12317231",
+    "pubDate": "Tue, 08 Sep 2026 07:00:00 GMT",
+    "source": "JTBC",
+    "domain": "news.jtbc.co.kr",
+    "thumb": "https://photo.jtbc.co.kr/news/jam_photo/202609/08/63029f28-5528-416f-ad51-1a73d0554629.jpg"
   },
   {
     "title": "공연 미루고 투병 아이유, 단발머리 변신해 신곡 발표",
@@ -294,14 +302,6 @@
     "source": "엘르 코리아 │ ELLE KOREA",
     "domain": "elle.co.kr",
     "thumb": "https://www.elle.co.kr/resources/online/thumbnail/hf/2026/08/31/ae381b33-6d8d-4fca-9ee6-b786b9bbb149.jpg"
-  },
-  {
-    "title": "아이유, 이종석과 결별 1달 만에 전남친 '장기하' 소환....의미심장한 선곡",
-    "link": "https://www.chosun.com/entertainments/enter_general/2026/08/06/GIYGMYJQGM4DCM3BGAYTMOLFMU/",
-    "pubDate": "Thu, 06 Aug 2026 07:00:00 GMT",
-    "source": "조선일보",
-    "domain": "chosun.com",
-    "thumb": "https://www.chosun.com/resizer/v2/HE2DMZRYGQ4TANTGGM4TONRZMU.jpg?auth=cdeb79d8cf974eebb9573b2f78b6a63ff302633a360b342736caf1fe75bd15d8&amp;width=700&amp;height=367&amp;smart=true"
   },
   {
     "title": "노래할 때 '내 목소리가 울린다'… 아이유 멈춰 세운 '이 질환'",
