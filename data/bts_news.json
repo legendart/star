@@ -1,5 +1,21 @@
 [
   {
+    "title": "30대 이하 ‘완전체 BTS’·40대 이상 ‘임영웅 천하’…올해의 가요는 ‘갑자기’·‘사랑은 늘 도망가’",
+    "link": "https://www.issueon.co.kr/news/articleView.html?idxno=14641",
+    "pubDate": "Tue, 22 Dec 2026 16:38:06 GMT",
+    "source": "ISSUE ON (이슈온)",
+    "domain": "issueon.co.kr",
+    "thumb": "https://cdn.issueon.co.kr/news/photo/202612/14641_13364_2449.png"
+  },
+  {
+    "title": "BTS 정국, 발매곡 19곡 모두 빌보드 차트인",
+    "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222232759bPx",
+    "pubDate": "Tue, 22 Dec 2026 14:28:00 GMT",
+    "source": "연합뉴스TV",
+    "domain": "yonhapnewstv.co.kr",
+    "thumb": "https://media.yonhapnewstv.co.kr/article/MYH/20261222/MYH20261222232759bPx.jpg"
+  },
+  {
     "title": "방탄소년단 x 후지필름 인스탁스 스퀘어 2, 일곱 멤버를 별자리에 담다",
     "link": "https://hypebeast.kr/2026/12/bts-instax-square-2-collaboration-release-info",
     "pubDate": "Tue, 22 Dec 2026 09:22:33 GMT",
@@ -80,14 +96,6 @@
     "thumb": "https://biz.chosun.com/resizer/v2/CUR55UZO2ZC4XPEL2HBHFC7USE.jpg?auth=1fa158da1becd54e7d8bfc3cd40f34267a10134401491772f7680fc7a7a51db2&amp;width=1200&amp;height=630&amp;smart=true"
   },
   {
-    "title": "30대 이하는 BTS·40대 이상은 임영웅에 열광했다",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FNmRybXR3Z1JaMFpiSVpFMjF5SXlvTVJSTTRsMXZCLUpMLW9wOXFKTEk2Tlg4T3JXaWJnNW85STJNMkY1ZzNGTmZtbmU2X0Q3cjFFM2JRWks4UQ?oc=5",
-    "pubDate": "Tue, 22 Dec 2026 02:20:49 GMT",
-    "source": "Radio Seoul",
-    "domain": "news.google.com",
-    "thumb": null
-  },
-  {
     "title": "BTS 제이홉 공연표 미끼로 3만원 챙겼다가···징역 8개월 확정",
     "link": "https://sports.khan.co.kr/article/202612221104003",
     "pubDate": "Tue, 22 Dec 2026 02:04:00 GMT",
@@ -118,22 +126,6 @@
     "source": "연합뉴스TV",
     "domain": "yonhapnewstv.co.kr",
     "thumb": "https://media.yonhapnewstv.co.kr/article/AKR/20261222/AKR20261222095022668_01_i.jpg"
-  },
-  {
-    "title": "BTS 슈가·라이즈 은석·코르티스 성현·제임스, 유픽 '베스트 포지션' 결선서 격돌!",
-    "link": "https://m.anewsa.com/article_sub3.php?number=3230794&type=&mobile=",
-    "pubDate": "Tue, 22 Dec 2026 00:43:43 GMT",
-    "source": "아시아뉴스통신",
-    "domain": "m.anewsa.com",
-    "thumb": "https://www.anewsa.com/news_images/2026/12/22/mark/20261222095142.jpg"
-  },
-  {
-    "title": "방탄소년단, 브라질 ‘리빙 레전드’ 카카와 조우",
-    "link": "https://www.munhwa.com/article/11640403",
-    "pubDate": "Tue, 22 Dec 2026 00:36:25 GMT",
-    "source": "문화일보",
-    "domain": "munhwa.com",
-    "thumb": "https://wimg.munhwa.com/news/cms/2026/12/22/news-p.v1.20261222.6ee02feca219432584bdcb9792c6e315_R.jpg"
   },
   {
     "title": "방탄소년단(BTS), 축구 전설 카카와 풋살 대결..‘달려라 방탄 2.0’",
@@ -168,20 +160,12 @@
     "thumb": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026122208584108851046a9e4dd7f220867377.jpg&nmt=30"
   },
   {
-    "title": "\"BTS 일곱 멤버 상징한 북두칠성 새겼다\"···후지필름, 한정판 즉석카메라 출시",
-    "link": "https://www.campaigninsight.co.kr/news/articleView.html?idxno=8041",
-    "pubDate": "Mon, 21 Dec 2026 23:55:30 GMT",
-    "source": "캠페인 인사이트",
-    "domain": "campaigninsight.co.kr",
-    "thumb": "https://cdn.campaigninsight.co.kr/news/photo/202612/8041_10552_4656.jpg"
-  },
-  {
     "title": "BTS·임영웅, 세대별 ‘올해를 빛낸 가수’ 1위",
     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744824",
     "pubDate": "Mon, 21 Dec 2026 22:16:00 GMT",
     "source": "KBS 뉴스",
     "domain": "news.kbs.co.kr",
-    "thumb": null
+    "thumb": "http://news.kbs.co.kr/data/news/title_image/newsmp4/newsplaza_p1/2026/12/22/270_8744824.jpg"
   },
   {
     "title": "BTS 정국, 발매곡 19곡 모두 빌보드에‥\"역사상 유일\"",
@@ -190,6 +174,14 @@
     "source": "MBC 뉴스",
     "domain": "imnews.imbc.com",
     "thumb": "https://image.imnews.imbc.com/replay/2026/nwtoday/article/__icsFiles/afieldfile/2026/12/22/today_20261222_071326_2_18_Large.jpg"
+  },
+  {
+    "title": "30대 이하는 BTS·40대 이상은 임영웅에 열광했다",
+    "link": "https://www.sedaily.com/article/20129433",
+    "pubDate": "Mon, 21 Dec 2026 21:34:00 GMT",
+    "source": "서울경제",
+    "domain": "sedaily.com",
+    "thumb": "https://wimg.sedaily.com/news/cms/2026/12/21/news-p.v1.20261221.0ddc10e7b973449fbe4ef85dac181539_P1.jpg"
   },
   {
     "title": "후지필름, BTS 인스탁스 스퀘어 2 공개…내년 3월 미국 출시",
@@ -216,20 +208,28 @@
     "thumb": "https://img.khan.co.kr/news/2026/12/21/l_2026122201000652800060351.jpg"
   },
   {
-    "title": "BTS in São Paulo 예고",
-    "link": "https://t.co/RgB7aXZJFD",
-    "pubDate": "Mon, 21 Dec 2026 11:00:02 GMT",
-    "source": "Howl.link",
-    "domain": "t.co",
-    "thumb": null
-  },
-  {
     "title": "전역한 BTS 4년 만에 왕좌 탈환…임영웅은 7년째 ‘철옹성’",
     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095958",
     "pubDate": "Mon, 21 Dec 2026 10:32:41 GMT",
     "source": "전남일보|진일보",
     "domain": "jnilbo.com",
     "thumb": "https://cdn.jnilbo.com/news/photo/202612/90000095958_636219_2733.jpg"
+  },
+  {
+    "title": "'올해를 빛낸 가수' BTS·임영웅",
+    "link": "https://www.hankyung.com/article/202612213588H",
+    "pubDate": "Mon, 21 Dec 2026 09:03:40 GMT",
+    "source": "한국경제",
+    "domain": "hankyung.com",
+    "thumb": "https://img.hankyung.com/photo/202612/01.46812952.1.jpg"
+  },
+  {
+    "title": "BTS 4년 만에 ‘올해의 가수’ 정상 탈환…임영웅은 7년 연속 1위 [갤럽]",
+    "link": "https://www.kado.net/news/articleView.html?idxno=2092897",
+    "pubDate": "Mon, 21 Dec 2026 08:46:44 GMT",
+    "source": "강원도민일보",
+    "domain": "kado.net",
+    "thumb": "https://cdn.kado.net/news/photo/202612/2092897_905350_3538.jpg"
   },
   {
     "title": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
@@ -246,14 +246,6 @@
     "source": "한국일보",
     "domain": "hankookilbo.com",
     "thumb": "https://newsimg.hankookilbo.com/2026/12/21/138635f8-b1c1-4330-b8e6-6cbdc9a4ff91.jpg"
-  },
-  {
-    "title": "30대 이하는 다시 BTS, 40대 이상은 7년째 임영웅···한국갤럽 발표 ‘올해를 빛낸 가수’",
-    "link": "https://www.khan.co.kr/article/202612211644001",
-    "pubDate": "Mon, 21 Dec 2026 07:44:00 GMT",
-    "source": "경향신문",
-    "domain": "khan.co.kr",
-    "thumb": "https://img.khan.co.kr/news/2026/12/21/news-p.v1.20261221.3b8c15288842499fb9d338fd676474bf_P1.jpg"
   },
   {
     "title": "BTS·임영웅 ’올해의 가수 1위’…’거제 야호’ 리센느, 첫 10위권",
@@ -289,11 +281,11 @@
   },
   {
     "title": "코드 쿤스트, BTS 정국 녹음에 감탄…3년간 공들인 정규 6집",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JclJHR1RBVzV3RlJOZHZNekFpSHliSThBWUNNeTVnWlBPTlpaRER5bXk1U2lqbUxqeVQ5ZFYtbi1ha0c4Nm5Xc2t0Rk1ucDNTb2xISXhiQUhYTjQwNFdRTEJyZENRYnVsY2lLVGRyRQ?oc=5",
+    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095383",
     "pubDate": "Sun, 20 Dec 2026 06:22:43 GMT",
     "source": "전남일보|진일보",
-    "domain": "news.google.com",
-    "thumb": null
+    "domain": "jnilbo.com",
+    "thumb": "https://cdn.jnilbo.com/news/photo/202612/90000095383_635303_2142.png"
   },
   {
     "title": "BTS, 재키량 추모 \"누구의 생명도 무분별한 폭력으로 희생 안돼\"",
@@ -313,10 +305,18 @@
   },
   {
     "title": "공장 없이 '1조 매출'…BTS가 이룬 산업적 가치",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BM0NSY2lOMkkzdU0wUHNTLVgwZUd6RVIwY3R2c3VjWlNjNHQ5Rk8wT1pDaUMtQ1FWT1NYYXNDY2JOWWFodFY2cW45TFg3Vy0wRmZGb1VTTDhHRTTSAWBBVV95cUxPcmlyT3p5TkZtdXhtWXFBRi1xTUhSZ3otVk4xeXdzLTc1VDZkWXEzdVZIWmM1Ry1TMzZBUnNwTVJha3kycG9SbWF2bThqVDhUOThPR3dBdU9xeXVYTTJtTUY?oc=5",
+    "link": "https://www.yna.co.kr/view/AKR20261217183600546",
     "pubDate": "Thu, 17 Dec 2026 23:44:47 GMT",
     "source": "연합뉴스",
-    "domain": "news.google.com",
-    "thumb": null
+    "domain": "yna.co.kr",
+    "thumb": "https://img3.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217183600546_01_i_P4.jpg"
+  },
+  {
+    "title": "BTS, 日 국립경기장 사상 첫 7회 콘서트…10년 만 삿포로 공연도",
+    "link": "https://www.yna.co.kr/view/AKR20261214015000005",
+    "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+    "source": "연합뉴스",
+    "domain": "yna.co.kr",
+    "thumb": "https://img7.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214015000005_01_i_P4.jpg"
   }
 ]
