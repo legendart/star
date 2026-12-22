@@ -25,10 +25,10 @@
   },
   {
     "title": "위버스 미완소년 Media - [GIFT_FILE_i] Be There For Me - NCT 127 BY MiiWAN",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtakl4cXh3YzlvZGlUWFZuSzdjS05vQWt4VGo0SENNZ1dFWWRBSGxVcmRoMVZCbi1DWWZIeUxzSFVXNjdEaUIxYzlTRVMzbFZndnFkenFiMXEwdFdUaWc?oc=5",
+    "link": "https://weverse.io/miiwan/media/3-245089444?hl=ko",
     "pubDate": "Mon, 21 Dec 2026 12:01:58 GMT",
     "source": "Weverse",
-    "domain": "news.google.com",
+    "domain": "weverse.io",
     "thumb": null
   },
   {
@@ -57,10 +57,10 @@
   },
   {
     "title": "위버스 NCT 127 이미지 - [From. DOYOUNG] #2026.",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SZ2N2Z3QtcVJQOGUtOXJ4MW5ObVhkaFNsY1ZhcFBlYktwY2E0ODBMcWxmR0oyeWlJT1hyOXZHbUIxQlNob2VLYmFON0J5enJPV05HaXBrTGhPMnMtNmc?oc=5",
+    "link": "https://weverse.io/nct127/media/4-245037180?hl=ko",
     "pubDate": "Mon, 21 Dec 2026 06:00:07 GMT",
     "source": "Weverse",
-    "domain": "news.google.com",
+    "domain": "weverse.io",
     "thumb": null
   },
   {
@@ -104,14 +104,6 @@
     "thumb": "https://www.starnewskorea.com/og-card/ko/2026122020321222264/2-20261220204708.jpg"
   },
   {
-    "title": "NCT 도영, 군 휴가 중 지수·박진영 만남 공개",
-    "link": "https://news.jkn.co.kr/post/1179801",
-    "pubDate": "Sat, 19 Dec 2026 22:36:00 GMT",
-    "source": "재경일보",
-    "domain": "news.jkn.co.kr",
-    "thumb": null
-  },
-  {
     "title": "성시경, 'NCT 탈퇴' 마크 진중한 음악관에 감탄..\"생각 많은 멋진 후배\"[★밤TV][고막남친]",
     "link": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121822090685552",
     "pubDate": "Fri, 18 Dec 2026 21:22:00 GMT",
@@ -133,7 +125,15 @@
     "pubDate": "Fri, 18 Dec 2026 14:25:04 GMT",
     "source": "MHN스포츠",
     "domain": "mhnse.com",
-    "thumb": null
+    "thumb": "https://cdn.mhnse.com/mhnsports/2026/12/18231650/thumb_ccms_101073.jpg"
+  },
+  {
+    "title": "NCT 헨드리, 스튜디오에서 여유 한때",
+    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304085",
+    "pubDate": "Fri, 18 Dec 2026 06:41:11 GMT",
+    "source": "톱스타뉴스",
+    "domain": "topstarnews.net",
+    "thumb": "https://cdn.topstarnews.net/news/photo/202612/16304085_2121268_4045_crop.jpg"
   },
   {
     "title": "NCT 태용 내년 2월부터 아시아 투어…7개 지역서 총 9회 공연",
@@ -152,12 +152,28 @@
     "thumb": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/17/918d9276-1b2b-4857-8b2d-6b7910e3eb3e.jpg"
   },
   {
-    "title": "BTS 진·정국, NCT 해찬 잡아라…막바지 경쟁 돌입",
-    "link": "https://enews.imbc.com/News/RetrieveNewsInfo/528428",
-    "pubDate": "Thu, 17 Dec 2026 05:30:00 GMT",
-    "source": "iMBC 연예",
-    "domain": "enews.imbc.com",
-    "thumb": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/17/bda9ce55-54f2-40b1-87c2-461ef6cbb8fe.png"
+    "title": "NCT 태용, 1년 1개월 만 솔로 콘서트…아시아 7개 도시서 ‘파장’",
+    "link": "https://www.mk.co.kr/news/hot-issues/12236679",
+    "pubDate": "Thu, 17 Dec 2026 06:09:24 GMT",
+    "source": "매일경제",
+    "domain": "mk.co.kr",
+    "thumb": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.0ab45625fe47461eb44acc97a1fe1137_R.jpg"
+  },
+  {
+    "title": "NCT 태용, 亞 7개 지역서 'TY TRACK Ⅱ' 투어 개최한다",
+    "link": "https://www.chosun.com/entertainments/music/2026/12/17/MEYDEYTBMVQTIYZTMRQWCYJUGM/",
+    "pubDate": "Thu, 17 Dec 2026 06:00:00 GMT",
+    "source": "조선일보",
+    "domain": "chosun.com",
+    "thumb": "https://www.chosun.com/resizer/v2/GY2WEMZTMI2DSOJYGVQTEZRZGE.jpg?auth=fa7aa8b02266970a0464d381bbb632a01e7bdebad1c521da826854f4cce9311f&amp;width=530&amp;height=278&amp;smart=true"
+  },
+  {
+    "title": "NCT 지성, '배우' 박지성으로 눈도장..'크래시2' 뭉클 성장 서사",
+    "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/G5RTCZRSG4YDSMZQMNTDCMDBGU/",
+    "pubDate": "Thu, 17 Dec 2026 01:14:00 GMT",
+    "source": "조선일보",
+    "domain": "chosun.com",
+    "thumb": "https://www.chosun.com/resizer/v2/HA4GIOBZMM4DMNBQMFTGKMLCME.jpg?auth=ab8b09892858604e29632968ed1516099dec6f2d203a698d9400572697d632be&amp;width=530&amp;height=278&amp;smart=true"
   },
   {
     "title": "플레이브·NCT 127, 방탄소년단 턱밑 추격…'가수 대상' 접전",
@@ -209,19 +225,11 @@
   },
   {
     "title": "IPX, NCT DREAM 공식 협업 캐릭터 IP ‘드리미즈’의 ‘COZY Dreamiez POP-UP’ 오픈…드림숲·디저트 이어 이번엔 ‘겨울 아지트’",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWkhNeHRGaUNNUDRqVXBWZ1RRQWFLOHNkY1Rob3JpSTR3cnZwMWhtd0VGNGlVZWd4VWlmcTBTUlVKQmcyS3YyS2VoRzh5LWFhV3dObG9VbWZTQWpTa3VnOG9VSVQwSFZwVXNiYlV6M3pMN3BheHlpVG9jV1lqRkZKMGJSMlNQRWhCQXR2VUhMa2s2VHJJaXYtMzBpbDQtSFo4c2JjZlV0aElOcG8tQ2R4Nnl5bHVZbkIyT18w?oc=5",
+    "link": "https://linefriends.com/ko-kr/media/ipx-nct-dream-gongsig-hyeobeob-kaerigteo-ip-deurimijeuyi-cozy-dreamiez-pop-up-opeun",
     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
     "source": "LINE FRIENDS corporation",
-    "domain": "news.google.com",
+    "domain": "linefriends.com",
     "thumb": null
-  },
-  {
-    "title": "“감당할 자신 있냐?”···마크, NCT 떠나며 들은 말",
-    "link": "https://sports.khan.co.kr/article/202612041154003",
-    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-    "source": "스포츠경향",
-    "domain": "sports.khan.co.kr",
-    "thumb": "https://images.khan.co.kr/article/2026/12/04/news-p.v1.20261204.071521127f954ef5bd80f344e87ff915_P1.jpg"
   },
   {
     "title": "NCT DREAM, 정규 6집 ‘DREAM AFTER DREAM’으로 10주년 화려한 귀환",
@@ -246,14 +254,6 @@
     "source": "머니투데이",
     "domain": "mt.co.kr",
     "thumb": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1700,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/11/2026112617247220614_1.jpg"
-  },
-  {
-    "title": "NCT DREAM, 10주년 정규 6집 콘셉트 이미지 공개…진지한 눈빛에 팬심 설렘",
-    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087089",
-    "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-    "source": "전남일보|진일보",
-    "domain": "jnilbo.com",
-    "thumb": "https://cdn.jnilbo.com/news/photo/202611/90000087089_622337_843.jpg"
   },
   {
     "title": "생명대사 NCT 도영과 함께하는 '다시' - 영상 | 멀티미디어",
