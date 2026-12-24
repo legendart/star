@@ -72,14 +72,6 @@
     "thumb": "https://cdn.slist.kr/news/thumbnail/202612/791877_1207729_214_v150.jpg"
   },
   {
-    "title": "NCT윈윈, 카페에서 안경 셀카",
-    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307279",
-    "pubDate": "Tue, 22 Dec 2026 16:50:07 GMT",
-    "source": "톱스타뉴스",
-    "domain": "topstarnews.net",
-    "thumb": "https://cdn.topstarnews.net/news/photo/202612/16307279_2124973_4941_crop.jpg"
-  },
-  {
     "title": "NCT, 10주년 꽉 채운 전 팀 기록…다음 10년 여는 '네오' 저력",
     "link": "https://www.nc.press/news/articleView.html?idxno=633821",
     "pubDate": "Tue, 22 Dec 2026 05:39:45 GMT",
@@ -142,14 +134,6 @@
     "source": "iMBC 연예",
     "domain": "enews.imbc.com",
     "thumb": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/21/0ec6e520-6847-4d00-ba04-30d6bb679940.png"
-  },
-  {
-    "title": "NCT 태용, 2월 서울서 시작…'TY TRACK Ⅱ' 7개 도시 흔든다",
-    "link": "https://www.cineplay.co.kr/ko-kr/articles/31365",
-    "pubDate": "Fri, 18 Dec 2026 00:16:32 GMT",
-    "source": "씨네플레이",
-    "domain": "cineplay.co.kr",
-    "thumb": "https://cdn.www.cineplay.co.kr/w1200/q100/f_jpg/article-images/2026-12-17/a7b95a78-d8c0-4d3c-a892-8be06c261cc6.jpg"
   },
   {
     "title": "NCT 태용 내년 2월부터 아시아 투어…7개 지역서 총 9회 공연",
@@ -232,14 +216,6 @@
     "thumb": "https://img.etnews.com/news/article/2026/12/05/cms_temp_stats_17964006741748773171.jpg"
   },
   {
-    "title": "NCT 재현, 훈훈 볼하트",
-    "link": "https://m.imbc.com/enews/view/527097",
-    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-    "source": "MBC",
-    "domain": "m.imbc.com",
-    "thumb": "https://img.imbc.com/commons/2018/image/enews/meta_enter.jpg"
-  },
-  {
     "title": "IPX, NCT DREAM 공식 협업 캐릭터 IP ‘드리미즈’의 ‘COZY Dreamiez POP-UP’ 오픈…드림숲·디저트 이어 이번엔 ‘겨울 아지트’",
     "link": "https://linefriends.com/ko-kr/media/ipx-nct-dream-gongsig-hyeobeob-kaerigteo-ip-deurimijeuyi-cozy-dreamiez-pop-up-opeun",
     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
@@ -262,6 +238,22 @@
     "source": "대한민국 정책브리핑",
     "domain": "korea.kr",
     "thumb": "https://www.korea.kr/newsWeb/resources/attaches/2026.11/26/5923091d790df4cc2eff0d35c7423f25.jpg"
+  },
+  {
+    "title": "‘데뷔 10주년’ NCT DREAM, 11연속 밀리언셀러 등극",
+    "link": "https://news.jtbc.co.kr/article/NB12328237",
+    "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+    "source": "JTBC",
+    "domain": "news.jtbc.co.kr",
+    "thumb": "https://photo.jtbc.co.kr/news/jam_photo/202611/16/64236b92-a4da-41e6-a709-c3c8c8dc96f7.jpg"
+  },
+  {
+    "title": "NCT 드림, 6집으로 11개 앨범 연속 밀리언셀러 달성",
+    "link": "https://www.yna.co.kr/view/AKR20261116060000005",
+    "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+    "source": "연합뉴스",
+    "domain": "yna.co.kr",
+    "thumb": "https://img5.yna.co.kr/etc/inner/KR/2026/11/16/AKR20261116060000005_01_i_P4.jpg"
   },
   {
     "title": "NCT, 美 ‘2027 코첼라’ 출격..K팝 보이그룹 유일 합류",
@@ -310,6 +302,14 @@
     "source": "연합뉴스",
     "domain": "yna.co.kr",
     "thumb": "https://img3.yna.co.kr/etc/inner/KR/2026/10/16/AKR20261016059100005_02_i_P4.jpg"
+  },
+  {
+    "title": "마크, 10일 신곡 ‘마이 프렌드’…NCT 탈퇴 후 첫 컴백",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8652752",
+    "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
+    "source": "KBS 뉴스",
+    "domain": "news.kbs.co.kr",
+    "thumb": "http://news.kbs.co.kr/data/news/2026/09/02/20260902_cuqLoG.png"
   },
   {
     "title": "NCT 무대 의상으로 런웨이…10주년 기념 서울패션위크 협업",
