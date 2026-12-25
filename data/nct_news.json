@@ -40,22 +40,6 @@
     "thumb": "https://cdn.slist.kr/news/thumbnail/202612/792444_1208531_394_v150.jpg"
   },
   {
-    "title": "엔시티 위시, 청량함의 정석",
-    "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945919",
-    "pubDate": "Thu, 24 Dec 2026 16:15:39 GMT",
-    "source": "스포츠한국",
-    "domain": "sports.hankooki.com",
-    "thumb": "https://cdn.sports.hankooki.com/news/thumbnail/202612/6945919_1225200_1345_v150.jpg"
-  },
-  {
-    "title": "Weverse NCT 127 Image - ☃️ Who’s Snowman? ☃️",
-    "link": "https://weverse.io/nct127/media/3-245143246",
-    "pubDate": "Thu, 24 Dec 2026 16:01:54 GMT",
-    "source": "Weverse",
-    "domain": "weverse.io",
-    "thumb": null
-  },
-  {
     "title": "NCT 위시, '귀여움 가득한 소년들' (SBS 가요대전)",
     "link": "https://www.hankyung.com/article/202612241620H",
     "pubDate": "Thu, 24 Dec 2026 12:52:37 GMT",
@@ -70,22 +54,6 @@
     "source": "엑스포츠뉴스",
     "domain": "xportsnews.com",
     "thumb": "https://image.xportsnews.com/contents/images/upload/article/2026/1224/1798114835922200.webp"
-  },
-  {
-    "title": "NCT 127 ‘위풍당당’[엑's HD포토]",
-    "link": "https://www.xportsnews.com/article/2232069",
-    "pubDate": "Thu, 24 Dec 2026 12:20:47 GMT",
-    "source": "엑스포츠뉴스",
-    "domain": "xportsnews.com",
-    "thumb": "https://image.xportsnews.com/contents/images/upload/article/2026/1224/1798114835528634.webp"
-  },
-  {
-    "title": "NCT 127, 멋진 무대 기대해주세요",
-    "link": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/24/MMZTKYJYGY4DGZLEGI2WCYJQGQ/",
-    "pubDate": "Thu, 24 Dec 2026 12:07:00 GMT",
-    "source": "Chosunbiz",
-    "domain": "biz.chosun.com",
-    "thumb": "https://biz.chosun.com/resizer/v2/MQYGEZBTGE3WKNRTGI4TCY3DGY.jpg?auth=0ec995a9df19730296d800780306005c2b013743334c4de5b7618651bd221658&amp;width=650&amp;height=341&amp;smart=true"
   },
   {
     "title": "NCT 윈윈, 크리스마스 스티커 셀카",
@@ -120,14 +88,6 @@
     "thumb": "http://file.osen.co.kr/article_thumb/2026/12/24/202612242104777941_6b2d0a6bc4d50_300x.jpg"
   },
   {
-    "title": "NCT 127, 포토타임도 남다른 11년 차 아이돌 [2026 SBS 가요대전]",
-    "link": "https://biz.chosun.com/entertainment/movie/2026/12/24/MI2TCOJXGEZDQOLFMIZTKM3CGU/",
-    "pubDate": "Thu, 24 Dec 2026 10:51:00 GMT",
-    "source": "Chosunbiz",
-    "domain": "biz.chosun.com",
-    "thumb": "https://biz.chosun.com/resizer/v2/MM4DMYZUGM2DSYLEMRRTQZTDGU.jpg?auth=49a775ad36865d12acec4fafef5f7834e07afef7670338c152fda1e61b125cec&amp;width=900&amp;height=472&amp;smart=true"
-  },
-  {
     "title": "NCT 127, 훈훈함 넘치는 레드카펫",
     "link": "https://www.news1.kr/photos/8281121",
     "pubDate": "Thu, 24 Dec 2026 10:49:46 GMT",
@@ -160,20 +120,28 @@
     "thumb": "https://img.etnews.com/news/article/2026/12/24/cms_temp_stats_17981080521528768810.jpg"
   },
   {
-    "title": "NCT WISH 리쿠, 턱시도 하트 [포토엔HD]",
-    "link": "https://www.newsen.com/news_view.php?uid=202612241832585510&code=100600",
-    "pubDate": "Thu, 24 Dec 2026 09:33:05 GMT",
-    "source": "뉴스엔",
-    "domain": "newsen.com",
-    "thumb": "https://photo.newsen.com/news_photo/2026/12/24/202612241832585510_1.jpg"
-  },
-  {
     "title": "NCT WISH - Ode to Love (Christmas Ver.) I SPY♬",
     "link": "https://programs.sbs.co.kr/enter/2026sbsgayo/clip/90855/OC485212408",
     "pubDate": "Thu, 24 Dec 2026 09:17:40 GMT",
     "source": "programs.sbs.co.kr",
     "domain": "programs.sbs.co.kr",
     "thumb": "https://img2.sbs.co.kr/ops_clip_img/2026/12/24/12e477fc-764b-453d-8489-944898baca11318w640.jpg"
+  },
+  {
+    "title": "NCT 127, '숨길 수 없는 끼'",
+    "link": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326671",
+    "pubDate": "Thu, 24 Dec 2026 08:28:58 GMT",
+    "source": "SBS연예뉴스",
+    "domain": "ent.sbs.co.kr",
+    "thumb": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/24/30001108437_16v9.jpg"
+  },
+  {
+    "title": "NCT 127 `멋진 블랙 패션`",
+    "link": "https://mydaily.co.kr/page/view/2026122417231679443",
+    "pubDate": "Thu, 24 Dec 2026 08:23:16 GMT",
+    "source": "마이데일리",
+    "domain": "mydaily.co.kr",
+    "thumb": "https://img.mydaily.co.kr/photos/2026/12/24/2026122417231088883_x.jpg"
   },
   {
     "title": "엔시티 위시(NCT WISH), 2026 SBS 가요대전 레드카펫 참석",
@@ -190,6 +158,14 @@
     "source": "iMBC 연예",
     "domain": "enews.imbc.com",
     "thumb": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/24/5cacb327-ba2d-42f9-912b-8518e44d2e66.jpg"
+  },
+  {
+    "title": "NCT 위시 사쿠야, '인간 복숭아'",
+    "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026678",
+    "pubDate": "Thu, 24 Dec 2026 06:46:02 GMT",
+    "source": "SPOTV NEWS",
+    "domain": "spotvnews.co.kr",
+    "thumb": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1026678_2057397_3422.jpg"
   },
   {
     "title": "엔시티 127(NCT 127), 완벽한 비주얼",
@@ -214,6 +190,14 @@
     "source": "뉴시스",
     "domain": "newsis.com",
     "thumb": "https://img1.newsis.com/2026/12/24/NISI20261224_0021579799_web.jpg"
+  },
+  {
+    "title": "NCT 127, '포즈' (2026 SBS 가요대전 30th)",
+    "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605200",
+    "pubDate": "Thu, 24 Dec 2026 05:39:59 GMT",
+    "source": "스타데일리뉴스",
+    "domain": "stardailynews.co.kr",
+    "thumb": "https://cdn.stardailynews.co.kr/news/photo/202612/605200_605813_3954.jpg"
   },
   {
     "title": "NCT 127, 개성 넘치는 포즈",
@@ -294,6 +278,22 @@
     "source": "전남일보|진일보",
     "domain": "jnilbo.com",
     "thumb": "https://cdn.jnilbo.com/news/photo/202612/90000094781_634373_135.jpg"
+  },
+  {
+    "title": "NCT 재현의 49억짜리 갈아타기…강남과 성동의 엇갈린 성적표",
+    "link": "https://realty.chosun.com/m/article.amp.html?contid=2026121002770",
+    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+    "source": "땅집고",
+    "domain": "realty.chosun.com",
+    "thumb": "https://image.chosun.com/sitedata/thumbnail/202612/10/2026121002767_0_thumb.jpg"
+  },
+  {
+    "title": "261224 (목) NCT 127 2026 SBS 가요대전 생방",
+    "link": "https://weverse.io/nct127/notice/41823",
+    "pubDate": "Fri, 11 Dec 2026 06:29:04 GMT",
+    "source": "Weverse",
+    "domain": "weverse.io",
+    "thumb": null
   },
   {
     "title": "10주년 NCT 드림, 6집 '드림 애프터 드림'…\"희망 드리고 싶어\"",
