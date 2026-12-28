@@ -32,14 +32,6 @@
     "thumb": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&amp;simg=20261226215904057088c1ed9d56c145186144.jpg"
   },
   {
-    "title": "NCT WISH Community Post - 👋 - YUSHI",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uSVU5ODBmaVAwM3dweE96UmtLTE14M3EzWEFId1hiNVJ3cnZFcWFIVERfbkpIcDhZcG1qMTQ4VUhJc3BqOTdVVlhrYlN0YlBZbW50SlpQME4?oc=5",
-    "pubDate": "Sat, 26 Dec 2026 14:01:59 GMT",
-    "source": "Weverse",
-    "domain": "news.google.com",
-    "thumb": null
-  },
-  {
     "title": "NCT127 &amp; NCT드림, 내년 美 코첼라 동반 출격",
     "link": "https://www.newsen.com/news_view.php?uid=202612261545331210",
     "pubDate": "Sat, 26 Dec 2026 07:30:50 GMT",
@@ -137,10 +129,10 @@
   },
   {
     "title": "261224 (목) NCT 127 2026 SBS 가요대전 생방송 참여 안내",
-    "link": "https://weverse.io/nct127/notice/41823",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OQWtLT1ZjQ0x4RkhtSVh4WWdCaTVhM3BGUk9FRXFOamZmNFNzS01MTWJiNmhoWG5IRHIyc19DMngzelRJbWd6V2RsbERxZW8?oc=5",
     "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT",
     "source": "Weverse",
-    "domain": "weverse.io",
+    "domain": "news.google.com",
     "thumb": null
   },
   {
@@ -182,6 +174,14 @@
     "source": "조이뉴스24",
     "domain": "joynews24.com",
     "thumb": "https://static.inews24.com/v1/c05c78fdce3874.jpg"
+  },
+  {
+    "title": "NCT 위시 ‘자체발광’[엑's HD포토]",
+    "link": "https://www.xportsnews.com/article/2231773",
+    "pubDate": "Thu, 24 Dec 2026 05:05:18 GMT",
+    "source": "엑스포츠뉴스",
+    "domain": "xportsnews.com",
+    "thumb": "https://image.xportsnews.com/contents/images/upload/article/2026/1224/1798088674178642.webp"
   },
   {
     "title": "NCT WISH 시온, 시온앤시온",
@@ -248,14 +248,6 @@
     "thumb": "https://www.sportsworldi.com/content/image/2026/12/22/20261222505875.jpg"
   },
   {
-    "title": "NCT 127·NCT DREAM, 10년의 성장 넘어 코첼라로…2027년 글로벌 도약",
-    "link": "https://www.frame-less.co.kr/news/articleView.html?idxno=6630",
-    "pubDate": "Tue, 22 Dec 2026 00:51:28 GMT",
-    "source": "https://www.frame-less.co.kr/",
-    "domain": "frame-less.co.kr",
-    "thumb": "https://cdn.frame-less.co.kr/news/photo/202612/6630_17754_4732.jpg"
-  },
-  {
     "title": "NCT 127·NCT DREAM, 10주년은 거들 뿐…다음 무대는 코첼라",
     "link": "http://www.atstar1.com/news/articleView.html?idxno=6042212",
     "pubDate": "Tue, 22 Dec 2026 00:37:56 GMT",
@@ -294,6 +286,14 @@
     "source": "땅집고",
     "domain": "realty.chosun.com",
     "thumb": "https://image.chosun.com/sitedata/thumbnail/202612/10/2026121002767_0_thumb.jpg"
+  },
+  {
+    "title": "NCT 재현, '백만불짜리 보조개 콕'",
+    "link": "https://m.imbc.com/enews/view/527110",
+    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "source": "MBC",
+    "domain": "m.imbc.com",
+    "thumb": "https://img.imbc.com/commons/2018/image/enews/meta_enter.jpg"
   },
   {
     "title": "10주년 NCT 드림, 6집 '드림 애프터 드림'…\"희망 드리고 싶어\"",
