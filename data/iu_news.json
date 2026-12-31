@@ -1,59 +1,291 @@
 [
   {
-    "title": "아이유 신곡, 발매도 전에 ‘방송 부적격’…어떤 가사길래 수정까지?",
-    "link": "https://news.jtbc.co.kr/article/NB12335664",
-    "pubDate": "Thu, 31 Dec 2026 02:15:00 GMT",
-    "source": "JTBC",
-    "domain": "news.jtbc.co.kr",
-    "thumb": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/12/31/20261231142356041001.png"
+    "title": "페이커, 이상형 아이유와 첫 만남…‘냉장고를 부탁해’ 동반 출연",
+    "link": "https://www.koreaes.com/news/articleView.html?idxno=408084",
+    "pubDate": "Thu, 31 Dec 2026 12:24:00 GMT",
+    "source": "한국연예스포츠신문",
+    "domain": "koreaes.com",
+    "thumb": "https://cdn.koreaes.com/news/photo/202612/mn_408084_20261231212443_1.jpg"
   },
   {
-    "title": "아이유, 신곡 댄스 챌린지 1000만 뷰 돌파",
-    "link": "https://www.bntnews.co.kr/article/view/bnt202612310140",
-    "pubDate": "Thu, 31 Dec 2026 00:49:56 GMT",
-    "source": "bnt뉴스",
-    "domain": "bntnews.co.kr",
+    "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
+    "link": "https://www.hani.co.kr/arti/culture/music/1294506.html",
+    "pubDate": "Thu, 31 Dec 2026 10:31:00 GMT",
+    "source": "한겨레",
+    "domain": "hani.co.kr",
+    "thumb": "https://flexible.img.hani.co.kr/flexible/normal/1170/1454/imgdb/child/2026/1231/17986938258339_20261231501643.webp"
+  },
+  {
+    "title": "아이유, 새해 첫 주 컴백…방콕에서 월드투어 시작",
+    "link": "https://www.goodmorningvietnam.co.kr/news/article.html?no=85461",
+    "pubDate": "Thu, 31 Dec 2026 10:26:53 GMT",
+    "source": "굿모닝베트남미디어",
+    "domain": "goodmorningvietnam.co.kr",
+    "thumb": "https://www.goodmorningvietnam.co.kr/data/photos/20261253/art_17987124132149_ccaaea.jpg"
+  },
+  {
+    "title": "아이유, 신곡 가사 어떻길래...KBS \"욕설·비속어 방송 부적격\" 판정",
+    "link": "https://www.mt.co.kr/entertainment/2026/12/30/2026123013214027511",
+    "pubDate": "Thu, 31 Dec 2026 09:34:59 GMT",
+    "source": "머니투데이",
+    "domain": "mt.co.kr",
+    "thumb": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026123013214027511_1.jpg"
+  },
+  {
+    "title": "페이커, '이상형' 아이유 드디어 만났다…\"뭐하는 아이유?\" 소환에 진땀",
+    "link": "https://www.news1.kr/entertain/broadcast-tv/6404926",
+    "pubDate": "Thu, 31 Dec 2026 09:20:51 GMT",
+    "source": "뉴스1",
+    "domain": "news1.kr",
+    "thumb": "https://i3n.news1.kr/system/photos/2026/12/31/8290536/high.jpg"
+  },
+  {
+    "title": "아이유, 연말 맞아 3억 원 쾌척...올해 누적 기부액 9억 원",
+    "link": "https://www.koreaes.com/news/articleView.html?idxno=408078",
+    "pubDate": "Thu, 31 Dec 2026 09:20:00 GMT",
+    "source": "한국연예스포츠신문",
+    "domain": "koreaes.com",
+    "thumb": "https://cdn.koreaes.com/news/photo/202607/mn_408078_20261231182019_1.jpg"
+  },
+  {
+    "title": "아이유, 연말 맞아 3억원 기부…올해도 9억원 이상 나눴다",
+    "link": "https://news.jtbc.co.kr/article/NB12335752",
+    "pubDate": "Thu, 31 Dec 2026 08:48:02 GMT",
+    "source": "JTBC",
+    "domain": "news.jtbc.co.kr",
+    "thumb": "https://photo.jtbc.co.kr/news/jam_photo/202612/31/c09f0f24-22df-4149-88b0-5954e8e42331.jpg"
+  },
+  {
+    "title": "'냉부' 아이유 \"페이커가 이상형으로 꼽은 후 남동생이 자랑스러워해\"",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=03417766645684096&mediaCodeNo=257",
+    "pubDate": "Thu, 31 Dec 2026 07:56:26 GMT",
+    "source": "이데일리",
+    "domain": "edaily.co.kr",
+    "thumb": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123101003869600406491.jpg"
+  },
+  {
+    "title": "아이유, 연말 맞아 3억원 기부…올해만 총 9억원",
+    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000101739",
+    "pubDate": "Thu, 31 Dec 2026 07:07:44 GMT",
+    "source": "전남일보|진일보",
+    "domain": "jnilbo.com",
+    "thumb": "https://cdn.jnilbo.com/news/photo/202612/90000101739_643701_627.jpg"
+  },
+  {
+    "title": "아이유, 연말 맞이 3억원 기부…올해 공개된 기부액만 9억원",
+    "link": "https://www.kyeonggi.com/article/20261231580154",
+    "pubDate": "Thu, 31 Dec 2026 06:56:04 GMT",
+    "source": "경기일보",
+    "domain": "kyeonggi.com",
+    "thumb": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/31/.cache/512/20261231580155.jpg"
+  },
+  {
+    "title": "아이유, 연말 6개 단체에 3억원 기부…올해 누적 기부액 9억원",
+    "link": "https://www.jemin.com/news/articleView.html?idxno=856523",
+    "pubDate": "Thu, 31 Dec 2026 06:48:33 GMT",
+    "source": "제민일보",
+    "domain": "jemin.com",
+    "thumb": "https://cdn.jemin.com/news/thumbnail/202612/856523_444683_456_v150.jpg"
+  },
+  {
+    "title": "아이유, 연말 맞아 6개 단체에 모두 3억 원 기부",
+    "link": "https://www.ytn.co.kr/_cs/_ln_0106_202612311522274308_005.html",
+    "pubDate": "Thu, 31 Dec 2026 06:22:00 GMT",
+    "source": "YTN",
+    "domain": "ytn.co.kr",
+    "thumb": "https://image.ytn.co.kr/general/jpg/2026/1231/202612311522274308_t.jpg"
+  },
+  {
+    "title": "아이유, 연말 맞아 3억 기부…올해만 9억 ‘사랑 나눔’",
+    "link": "https://www.donga.com/news/Culture/article/all/20261231/135298492/2",
+    "pubDate": "Thu, 31 Dec 2026 06:18:00 GMT",
+    "source": "동아일보",
+    "domain": "donga.com",
+    "thumb": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135298493.2.jpg"
+  },
+  {
+    "title": "아이유, 연말에도 3억원 쾌척…올해 공개 기부액만 9억원",
+    "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634539",
+    "pubDate": "Thu, 31 Dec 2026 06:10:37 GMT",
+    "source": "메디컬투데이",
+    "domain": "mdtoday.co.kr",
+    "thumb": "https://cdn.mdtoday.co.kr/news/photo/202612/634539_346414_927.jpg"
+  },
+  {
+    "title": "‘이상형’ 아이유 만난 페이커, 16년 전 아재개그까지 소환…‘냉부’ 빅매치",
+    "link": "https://www.mk.co.kr/news/hot-issues/12247486",
+    "pubDate": "Thu, 31 Dec 2026 05:57:59 GMT",
+    "source": "매일경제",
+    "domain": "mk.co.kr",
+    "thumb": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.2f1d98410d84437e9419f6c0e738ba63_R.png"
+  },
+  {
+    "title": "아이유, 연말에도 3억원 통 큰 기부…올해만 9억원 나눔 실천",
+    "link": "http://www.snakorea.com/news/articleView.html?idxno=1076011",
+    "pubDate": "Thu, 31 Dec 2026 05:47:08 GMT",
+    "source": "서울뉴스통신",
+    "domain": "snakorea.com",
+    "thumb": "https://cdn.snakorea.com/news/thumbnail/202612/1076011_1032196_4555_v150.jpg"
+  },
+  {
+    "title": "아이유, 소아암 어린이·홀몸노인·여성 노숙인 위해 3억원 기부…올해만 9억원",
+    "link": "https://www.imaeil.com/page/view/2026123114344684920",
+    "pubDate": "Thu, 31 Dec 2026 05:34:54 GMT",
+    "source": "매일신문",
+    "domain": "imaeil.com",
+    "thumb": "https://www.imaeil.com/photos/2026/12/31/2026123114325745182_l.jpg"
+  },
+  {
+    "title": "아이유, 연말에도 3억원 기부…올해 공개된 기부액만 9억원",
+    "link": "https://www.kado.net/news/curationView.html?idxno=2094969",
+    "pubDate": "Thu, 31 Dec 2026 05:34:39 GMT",
+    "source": "강원도민일보",
+    "domain": "kado.net",
+    "thumb": "https://cdn.kado.net/news/photo/202612/2094969_907666_3412.png"
+  },
+  {
+    "title": "아이유, 연말 3억 원 추가 기부…올해 누적 9억 원 '선한 영향력'",
+    "link": "https://www.karnews.or.kr/news/articleView.html?idxno=27191",
+    "pubDate": "Thu, 31 Dec 2026 05:18:23 GMT",
+    "source": "한국부동산뉴스",
+    "domain": "karnews.or.kr",
+    "thumb": "https://cdn.karnews.or.kr/news/thumbnail/202612/27191_43138_189_v150.jpg"
+  },
+  {
+    "title": "아이유, 6곳에 총 3억 기부… 올해 기부액만 9억",
+    "link": "https://www.hankookilbo.com/news/article/A2026123113230004804",
+    "pubDate": "Thu, 31 Dec 2026 05:04:00 GMT",
+    "source": "한국일보",
+    "domain": "hankookilbo.com",
+    "thumb": "https://newsimg.hankookilbo.com/2026/12/31/5a4ced6b-1b47-413d-81cd-34170bceba16.jpg"
+  },
+  {
+    "title": "아이유, 연말에도 3억 원 쾌척…올해만 9억 원 기부",
+    "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231134357E5C",
+    "pubDate": "Thu, 31 Dec 2026 04:43:00 GMT",
+    "source": "연합뉴스TV",
+    "domain": "yonhapnewstv.co.kr",
+    "thumb": "https://media.yonhapnewstv.co.kr/article/AKR/20261231/AKR20261231134357E5C_01_i.jpg"
+  },
+  {
+    "title": "아이유, 연말 맞아 3억원 기부…‘아이유애나’ 이름으로 온기",
+    "link": "https://www.seoul.co.kr/news/life/2026/12/31/20261231500108",
+    "pubDate": "Thu, 31 Dec 2026 04:27:48 GMT",
+    "source": "서울신문",
+    "domain": "seoul.co.kr",
+    "thumb": "https://img.seoul.co.kr//img/upload/2026/12/31/SSC_20261231132746_O2.png"
+  },
+  {
+    "title": "아이유, 연말 맞아 총 6곳에 3억원 기부…한결같은 나눔 실천",
+    "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/HAYTEZTEGNSDIYRSGI2TCNBXG4/",
+    "pubDate": "Thu, 31 Dec 2026 04:27:00 GMT",
+    "source": "Chosunbiz",
+    "domain": "biz.chosun.com",
+    "thumb": "https://biz.chosun.com/resizer/v2/GFRTCOBXMY4GCMDCME2DQMJRMI.jpg?auth=e362dec2f0a65fe8fdabde1cb991fdd8decc5365096cef26cd12a6e5e6c70a53&amp;width=900&amp;height=472&amp;smart=true"
+  },
+  {
+    "title": "아이유, 기부도 아이유스럽게…‘통 큰’ 3억 원 기부",
+    "link": "https://sports.khan.co.kr/article/202612311318013",
+    "pubDate": "Thu, 31 Dec 2026 04:18:00 GMT",
+    "source": "스포츠경향",
+    "domain": "sports.khan.co.kr",
+    "thumb": "https://images.khan.co.kr/article/2026/12/31/news-p.v1.20261231.c7e40545f20f4b0b8cbcd7929e7946be_P1.png"
+  },
+  {
+    "title": "아이유, 연말 맞아 6곳에 총 3억원 기부…선한 영향력",
+    "link": "https://www.mk.co.kr/news/hot-issues/12246836",
+    "pubDate": "Thu, 31 Dec 2026 04:05:47 GMT",
+    "source": "매일경제",
+    "domain": "mk.co.kr",
+    "thumb": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.eafc9d596cfe4172a787e9ba958e0f23_R.png"
+  },
+  {
+    "title": "\"배우로서 부끄럽다\"…아이유·변우석 동반불참 '대군부인', 시청률 1위에도 고개숙인 사과",
+    "link": "https://www.chosun.com/entertainments/enter_general/2026/12/31/MJSDEMDEHE3GIMJUHA2TCMZUMI/",
+    "pubDate": "Thu, 31 Dec 2026 03:27:00 GMT",
+    "source": "조선일보",
+    "domain": "chosun.com",
+    "thumb": "https://www.chosun.com/resizer/v2/GAYDINJQGYYTQNBQME3TOZLDMM.jpg?auth=9f6a5c99d0a2f3aa87fb1dc820a79c06c3105d94858a7fd7a7991a824e6fcbd3&amp;width=700&amp;height=367&amp;smart=true"
+  },
+  {
+    "title": "컴백도 전에 터졌다…아이유 챌린지 1천만뷰",
+    "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231092245Mvf",
+    "pubDate": "Thu, 31 Dec 2026 01:27:00 GMT",
+    "source": "연합뉴스TV",
+    "domain": "yonhapnewstv.co.kr",
+    "thumb": "https://media.yonhapnewstv.co.kr/article/AKR/20261231/AKR20261231092245Mvf_01_i.jpg"
+  },
+  {
+    "title": "6년 만의 정규앨범, ‘우리가 몰랐던’ 아이유가 온다",
+    "link": "https://news.jtbc.co.kr/article/NB12335645",
+    "pubDate": "Thu, 31 Dec 2026 01:08:00 GMT",
+    "source": "JTBC",
+    "domain": "news.jtbc.co.kr",
+    "thumb": "https://photo.jtbc.co.kr/news/jam_photo/202612/31/8954cf35-8c3c-432a-8025-86c818b65638.jpg"
+  },
+  {
+    "title": "아이유가 직접 쓴 가사 어땠길래…KBS 부적격 판정에 수정 [지금이뉴스]",
+    "link": "https://m.ytn.co.kr/news_view.amp.php?param=0545_202612310950020673",
+    "pubDate": "Thu, 31 Dec 2026 00:50:00 GMT",
+    "source": "YTN",
+    "domain": "m.ytn.co.kr",
+    "thumb": "https://image.ytn.co.kr/special/jpg/0545/2026/202612310950020673_h.jpg"
+  },
+  {
+    "title": "아이유, 6년 만에 지상파 음악방송…정규 6집 내고 월드투어",
+    "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231082314Eai",
+    "pubDate": "Wed, 30 Dec 2026 23:23:00 GMT",
+    "source": "연합뉴스TV",
+    "domain": "yonhapnewstv.co.kr",
+    "thumb": "https://media.yonhapnewstv.co.kr/article/AKR/20261230/AKR20261231082314Eai_01_i.jpg"
+  },
+  {
+    "title": "아이유 직접 쓴 가사에 무슨 내용이…\"욕설·비속어·저속한 표현\" KBS 방송 부적격 판정",
+    "link": "https://www.imaeil.com/page/view/2026123107283747577",
+    "pubDate": "Wed, 30 Dec 2026 22:28:46 GMT",
+    "source": "매일신문",
+    "domain": "imaeil.com",
+    "thumb": "https://www.imaeil.com/photos/2026/12/23/2026122312054797055_l.jpg"
+  },
+  {
+    "title": "아이유·변우석 빈자리 뚫고 지성 대상 터졌다…11년 만에 MBC 정상, '21세기 대군부인'은 올해의 드라마",
+    "link": "https://www.jemin.com/news/articleView.html?idxno=856418",
+    "pubDate": "Wed, 30 Dec 2026 16:27:51 GMT",
+    "source": "제민일보",
+    "domain": "jemin.com",
     "thumb": null
   },
   {
-    "title": "아이유 신곡 ‘굿 걸 레시피’ KBS 방송 부적격 판정…가사 수정 뒤 재심의 예정",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pMXJuc0Mzc1lOcFpoZEdra3lTdUdMX0VNZGVYVGc0RkxsaGcxUUNmQkpxNk1FOC0tS1h3TGlFMWlWWldlcS1vb2M2c25zWDlPYnRNM1BCS3JqVlhSVFVpTm1ibV9mZGRhZjJyRnJFclhLdHc?oc=5",
-    "pubDate": "Thu, 31 Dec 2026 00:41:16 GMT",
-    "source": "스페셜타임스",
+    "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nak1NSnFSR3RSZVZKd2pCc0JxWmRqVllKS0RWbkNBdF9aSDBiOXpwdmFPWFVWMG1vc1hQcjhsZGJmWWw5X0pZMkNMb2xPaWhQaW5JdU14bV9IdUXSAWBBVV95cUxNQl9JQk5KVm0xVUpVUVdvd3lOLVQyS2VJS1pobmhVM0hpRFlIRnhtVmRZOVpMSk4xdnZMeTFMSTc3QTNEYjdYSElfV1dyYjZnbHhQQlZpbXBzakh2VnU3UzM?oc=5",
+    "pubDate": "Wed, 30 Dec 2026 12:20:40 GMT",
+    "source": "연합뉴스",
     "domain": "news.google.com",
     "thumb": null
   },
   {
-    "title": "아이유 신곡 ‘굿 걸 레시피’ KBS 부적격 판정…컴백 앞뒀는데 왜?",
-    "link": "https://biz.heraldcorp.com/article/10984736",
-    "pubDate": "Wed, 30 Dec 2026 22:08:35 GMT",
-    "source": "헤럴드경제",
-    "domain": "biz.heraldcorp.com",
-    "thumb": "https://wimg.heraldcorp.com/news/cms/2026/12/31/rcv.YNA.20260406.PYH2026040613880001300_P1.jpg"
+    "title": "'유퀴즈' 오늘(30일) 결방⋯아이유·노희경 작가 출연 내년으로",
+    "link": "https://www.etoday.co.kr/news/view/2667124",
+    "pubDate": "Wed, 30 Dec 2026 12:13:00 GMT",
+    "source": "이투데이",
+    "domain": "etoday.co.kr",
+    "thumb": "https://img.etoday.co.kr/pto_db/2026/12/20261230211307_2441417_1199_832.jpg"
   },
   {
-    "title": "6년 만에 음악방송 돌아오는 아이유…신곡 ‘굿 걸 레시피’ KBS 부적격 판정, 왜?",
-    "link": "https://www.daily25news.com/news/articleView.html?idxno=11108",
-    "pubDate": "Wed, 30 Dec 2026 15:36:02 GMT",
-    "source": "데일리25",
-    "domain": "daily25news.com",
-    "thumb": "https://cdn.daily25news.com/news/photo/202612/11108_15159_2743.jpeg"
+    "title": "유퀴즈 30일 결방…아이유 출연은 1월 6일",
+    "link": "https://www.jejutwn.com/news/article.html?no=466222",
+    "pubDate": "Wed, 30 Dec 2026 11:16:39 GMT",
+    "source": "제주교통복지신문",
+    "domain": "jejutwn.com",
+    "thumb": "https://www.jejutwn.com/data/photos/20261253/art_17986293992852.jpg"
   },
   {
-    "title": "아이유의 파격 변신…'착한 여자'를 거부한 신곡, 욕설까지 담은 이유는",
-    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16314300",
-    "pubDate": "Wed, 30 Dec 2026 13:04:23 GMT",
-    "source": "톱스타뉴스",
-    "domain": "topstarnews.net",
-    "thumb": "https://cdn.topstarnews.net/news/photo/202612/16314300_2132388_351_crop.jpg"
-  },
-  {
-    "title": "아이유가 직접 쓴 신곡, KBS ‘방송 부적격’ 판정…“욕설·비속어 사용”",
-    "link": "https://www.kyeonggi.com/article/20261230580534",
-    "pubDate": "Wed, 30 Dec 2026 12:44:35 GMT",
-    "source": "경기일보",
-    "domain": "kyeonggi.com",
-    "thumb": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/30/.cache/512/20261230580535.jpg"
+    "title": "'유 퀴즈 온 더 블럭' 결방, 아이유 출연 방송 언제?",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797021",
+    "pubDate": "Wed, 30 Dec 2026 11:00:00 GMT",
+    "source": "국제뉴스",
+    "domain": "gukjenews.com",
+    "thumb": "https://cdn.gukjenews.com/news/photo/202612/3797021_3986568_2024.png"
   },
   {
     "title": "아이유 신곡 ‘굿 걸 레시피’, KBS 부적격 판정…가사 어땠길래",
@@ -64,148 +296,12 @@
     "thumb": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/30/e0da192f-b695-46bf-a576-566cd6a86705.jpg"
   },
   {
-    "title": "12곡 중 단 1곡이 걸렸다…아이유 신곡, KBS 방송 부적격 판정",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HbWFoUFdJVFBuQmxaY2tWNUFLTGdOSTJpYl9hNjdId1NTaWFmeDhwc3c2QWxpSEtTQ0pYRHU5NXRpTWdGWFF4YjJWOVJSNGdXSkI4RFJtSQ?oc=5",
-    "pubDate": "Wed, 30 Dec 2026 09:42:10 GMT",
-    "source": "매일경제",
-    "domain": "news.google.com",
-    "thumb": null
-  },
-  {
-    "title": "아이유, 신곡 KBS 방송 부적격 판정에 \"가사 수정 완료\"[공식]",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmcFdZRjFXNVEyN1lwR0ZNTWtCTEd3d245aWVUcEtJdlc0R2FmLW9xSnEzZ1VNOHNzbWZhRDVKQmlXaXI5aWJEbHEzYXpSeW0zbDAtVWQwYUM3Ui1ncE1taVpXb1RJamhjd291d0R4Mk0?oc=5",
-    "pubDate": "Wed, 30 Dec 2026 09:11:15 GMT",
-    "source": "SPOTV NEWS",
-    "domain": "news.google.com",
-    "thumb": null
-  },
-  {
-    "title": "아이유 신곡, KBS 방송 부적격 판정…소속사 \"가사 일부 수정\"",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=04942966645683768&mediaCodeNo=257",
-    "pubDate": "Wed, 30 Dec 2026 08:51:13 GMT",
-    "source": "이데일리",
-    "domain": "edaily.co.kr",
-    "thumb": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003737000391371.jpg"
-  },
-  {
-    "title": "아이유, 신곡 '굿 걸 레시피' KBS 방송 부적격 판정…가사 수정",
-    "link": "http://www.queen.co.kr/news/articleView.html?idxno=468776",
-    "pubDate": "Wed, 30 Dec 2026 08:03:31 GMT",
-    "source": "Queen 이코노미퀸",
-    "domain": "queen.co.kr",
-    "thumb": null
-  },
-  {
-    "title": "아이유, 신곡 KBS 방송 부적격 판정에 결국…\"가사 수정 완료\"",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kXzlYMlhMbHhHMXZhYmxkRFBuejJMbEJjX2lWOGEtOHBZWGhkcHVZNDRUOWNhVENTR2ZJV0xIREUyUW9pcVpLWlJvOTZNZjdBdFR6QjVIbWN2RUE?oc=5",
-    "pubDate": "Wed, 30 Dec 2026 07:40:00 GMT",
-    "source": "텐아시아",
-    "domain": "news.google.com",
-    "thumb": null
-  },
-  {
-    "title": "아이유 신곡 '굿 걸 레시피', KBS서 못 듣나…가요 심의 부적격 판정",
-    "link": "https://www.goodkyung.com/news/articleView.html?idxno=294983",
-    "pubDate": "Wed, 30 Dec 2026 06:59:42 GMT",
-    "source": "굿모닝경제",
-    "domain": "goodkyung.com",
-    "thumb": "https://cdn.goodkyung.com/news/thumbnail/202612/294983_270687_4235_v150.jpg"
-  },
-  {
-    "title": "아이유 신곡 '굿 걸 레시피', KBS 방송 부적격 판정에 \"가사 수정\"",
-    "link": "https://www.fnnews.com/news/202612301546297833",
-    "pubDate": "Wed, 30 Dec 2026 06:46:13 GMT",
-    "source": "파이낸셜뉴스",
-    "domain": "fnnews.com",
-    "thumb": "https://image.fnnews.com/resource/media/image/2026/12/30/202612301546092178_e.jpg"
-  },
-  {
-    "title": "컴백 앞둔 아이유, 신곡 '굿 걸 레시피' KBS 부적격 판정에 \"가사 수정중\" [공식]",
-    "link": "http://m.tvdaily.co.kr/article.php?aid=17986118921815489010",
-    "pubDate": "Wed, 30 Dec 2026 06:24:52 GMT",
-    "source": "티브이데일리",
-    "domain": "m.tvdaily.co.kr",
-    "thumb": "http://www.tvdaily.co.kr/upimages/gisaimg/202612/301815489.jpg"
-  },
-  {
-    "title": "아이유 신곡, KBS 심의서 ‘방송 부적격’…12곡 중 타이틀곡만 제동",
-    "link": "http://www.snakorea.com/news/articleView.html?idxno=1075719",
-    "pubDate": "Wed, 30 Dec 2026 06:15:18 GMT",
-    "source": "서울뉴스통신",
-    "domain": "snakorea.com",
-    "thumb": "https://cdn.snakorea.com/news/thumbnail/202612/1075719_1031787_1352_v150.jpg"
-  },
-  {
-    "title": "아이유, 문제된 신곡 가사 뭐길래…방송 부적격 판정에 결국 수정",
-    "link": "https://m.newsen.com/news_view.php?uid=202612301458230410",
-    "pubDate": "Wed, 30 Dec 2026 06:11:23 GMT",
-    "source": "뉴스엔",
-    "domain": "m.newsen.com",
-    "thumb": null
-  },
-  {
-    "title": "‘KBS 부적격’ 아이유 신곡, MV 티저엔 ‘자아 상실’ 섬뜩한 경고[SC이슈]",
-    "link": "https://www.chosun.com/entertainments/enter_general/2026/12/30/MRSWIOBRMFQTMZBTGQ4WEYZRMM/",
-    "pubDate": "Wed, 30 Dec 2026 05:55:00 GMT",
-    "source": "조선일보",
-    "domain": "chosun.com",
-    "thumb": "https://www.chosun.com/resizer/v2/ME4DQNZSGE3GENJYMEYGEMTGG4.jpg?auth=f0af451f5eaed138b5034ec692af8c441c932982c654525f5b5d1c6a1a843ace&amp;width=700&amp;height=367&amp;smart=true"
-  },
-  {
-    "title": "아이유 신곡 '굿 걸 레시피', KBS 방송 부적격",
-    "link": "https://www.newsis.com/view/NISX20261230_0003929533",
-    "pubDate": "Wed, 30 Dec 2026 05:52:04 GMT",
-    "source": "뉴시스",
-    "domain": "newsis.com",
-    "thumb": "https://img1.newsis.com/2026/12/15/NISI20261215_0002319590_web.jpg"
-  },
-  {
-    "title": "아이유 '굿 걸 레시피' KBS 방송 부적격…원곡도 바꿔야 할까",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfaElEWm5DcjRCVUJfSnQ3R1RUTWQzU3JaOHFJRlNaUGZ2U054bjZaMzR0QVNHRVVMZGtOT1g0ZTVnRGFvSlJpVWRvcWdyMnFBQUQxeg?oc=5",
-    "pubDate": "Wed, 30 Dec 2026 05:52:00 GMT",
-    "source": "노컷뉴스",
-    "domain": "news.google.com",
-    "thumb": null
-  },
-  {
-    "title": "아이유 측, 신곡 KBS 심의 부적격 판정에 “가사 수정” [공식]",
-    "link": "https://isplus.com/article/view/isp202612300098",
-    "pubDate": "Wed, 30 Dec 2026 05:48:00 GMT",
-    "source": "일간스포츠",
-    "domain": "isplus.com",
-    "thumb": "https://isplus.com/data/isp/image/2026/12/30/isp20261230000228.800x.0.jpg"
-  },
-  {
-    "title": "\"저속한 가사\" 아이유, 컴백 코앞인데…신곡 '굿 걸 레시피' KBS 심의 부적격",
-    "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027572",
-    "pubDate": "Wed, 30 Dec 2026 05:28:15 GMT",
-    "source": "SPOTV NEWS",
-    "domain": "spotvnews.co.kr",
-    "thumb": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1027572_2059317_6487.jpg"
-  },
-  {
-    "title": "아이유, 신곡 가사 어떻길래...KBS \"욕설·비속어 방송 부적격\" 판정",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94LUJsQXd2cUxfRUE0Vmg0TzdfZEdqV3RvTGJBajkzejJ6SzB2WWk5UkY5TFBhSnhWZTBWM0RUZUlzc1RrSEhsLUJfLVM4WkU1TDhNbDlOUlRxMTBNOWlmUTZaWDdHVG5uekV1NlpUOHVBTk3SAXhBVV95cUxPM2tvQUdsS1RLY3R3dlhSTTlzS0xSaEpDX25iNFk5NVZCTFJBaGU3QzZkSzFlX04tR2FrRXlYb1Z5UkFsY0d6V3paZkJ0bTBSUmFoNGI3aTNxY21MUFE1T08xaExwOGpoZ1kxdGMwWUd6VERHcXFEMF8?oc=5",
-    "pubDate": "Wed, 30 Dec 2026 05:27:01 GMT",
-    "source": "머니투데이",
-    "domain": "news.google.com",
-    "thumb": null
-  },
-  {
-    "title": "아이유 신곡 ‘굿 걸 레시피’, KBS 방송 부적격 판정…“욕설·비속어 가사 포함”",
-    "link": "https://www.sedaily.com/article/20132589",
-    "pubDate": "Wed, 30 Dec 2026 04:28:59 GMT",
-    "source": "서울경제",
-    "domain": "sedaily.com",
-    "thumb": "https://wimg.sedaily.com/news/cms/2026/12/30/rcv.NEWS1.NEWS1.20261230.2026-12-30T115718_6402982_ENTERTAINMENTS_8287731_P1.jpg"
-  },
-  {
-    "title": "아이유 신곡 ‘굿 걸 레시피’, KBS 방송 부적격…욕설·비속어 사용",
-    "link": "https://www.etoday.co.kr/news/view/2666895",
-    "pubDate": "Wed, 30 Dec 2026 04:21:00 GMT",
-    "source": "이투데이",
-    "domain": "etoday.co.kr",
-    "thumb": "https://img.etoday.co.kr/pto_db/2026/09/20260918154902_2390427_1200_1799.jpg"
+    "title": "아이유·이무진·오브더블루, KBS 방송 부적격 판정",
+    "link": "https://news.tf.co.kr/read/entertain/2407129.htm",
+    "pubDate": "Wed, 30 Dec 2026 04:36:00 GMT",
+    "source": "더팩트",
+    "domain": "news.tf.co.kr",
+    "thumb": "https://img.tf.co.kr/article/home/2026/12/30/202663831798605094.jpg"
   },
   {
     "title": "아이유 신곡에 욕설·비속어... 방송 부적격 판정받았다",
@@ -216,107 +312,11 @@
     "thumb": "https://www.chosun.com/resizer/v2/QQEJAUHBXFASZGTJ3EXGUEQP7Q.JPG?auth=6e1be838d57dfad99a2f4f16be6ce6d4d634cad91a3c98d00786198d74cf9a39&amp;width=1200&amp;height=630&amp;smart=true"
   },
   {
-    "title": "아이유, 6년 만의 정규앨범 발매 앞두고 타이틀곡 방송 제동",
-    "link": "https://www.alphabiz.co.kr/news/articleView.html?idxno=206087",
-    "pubDate": "Wed, 30 Dec 2026 02:55:19 GMT",
-    "source": "알파경제",
-    "domain": "alphabiz.co.kr",
-    "thumb": "https://cdn.alphabiz.co.kr/news/photo/202612/206087_170866_5411.png"
-  },
-  {
-    "title": "아이유, 신곡 KBS서 못 듣나…가요심의 부적격 판정 \"저속한 표현 사용\"",
-    "link": "https://www.xportsnews.com/article/2233564",
-    "pubDate": "Wed, 30 Dec 2026 02:52:01 GMT",
-    "source": "엑스포츠뉴스",
-    "domain": "xportsnews.com",
-    "thumb": "https://image.xportsnews.com/contents/images/upload/article/2026/1230/1798598983199936.webp"
-  },
-  {
-    "title": "아이유 신곡, 방송 부적격",
-    "link": "https://www.bntnews.co.kr/article/view/bnt202612300178",
-    "pubDate": "Wed, 30 Dec 2026 02:41:40 GMT",
-    "source": "bnt뉴스",
-    "domain": "bntnews.co.kr",
-    "thumb": null
-  },
-  {
-    "title": "아이유, 신곡 방송 부적격…KBS \"욕설·비속어 가사 포함\"",
-    "link": "https://www.dispatch.co.kr/2352833",
-    "pubDate": "Wed, 30 Dec 2026 02:36:00 GMT",
-    "source": "디스패치",
-    "domain": "dispatch.co.kr",
-    "thumb": "https://dispatch.cdnser.be/cms-content/uploads/2026/12/30/9b57dcf4-9b5a-459a-ba60-1c8434706ebe.png"
-  },
-  {
-    "title": "아이유 컴백 앞두고…신곡 ‘굿 걸 레시피’ KBS 가요심의 부적격",
-    "link": "https://www.mk.co.kr/news/hot-issues/12245878",
-    "pubDate": "Wed, 30 Dec 2026 02:13:11 GMT",
-    "source": "매일경제",
-    "domain": "mk.co.kr",
-    "thumb": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.3c47bacdeed441af9f6de1bbcbf37412_R.png"
-  },
-  {
-    "title": "아이유·오브더블루·이무진 신곡, KBS 방송 부적격 판정",
-    "link": "https://www.joynews24.com/view/9993469",
-    "pubDate": "Wed, 30 Dec 2026 02:10:58 GMT",
-    "source": "조이뉴스24",
-    "domain": "joynews24.com",
-    "thumb": "https://static.inews24.com/v1/a76960e3165293.jpg"
-  },
-  {
-    "title": "기괴한 듯 자꾸 보게 되는 '중독성'… 아이유 타이틀곡 베일 벗었다",
-    "link": "https://www.wikitree.co.kr/articles/1187043",
-    "pubDate": "Mon, 28 Dec 2026 07:34:00 GMT",
-    "source": "위키트리",
-    "domain": "wikitree.co.kr",
-    "thumb": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/28/202612281631255153.jpg"
-  },
-  {
-    "title": "아이유, 신곡 뮤비서 통조림 들고 활짝…기발한 변신 - 연예 | 기사",
-    "link": "https://news.tf.co.kr/read/entertain/2406057.htm",
-    "pubDate": "Mon, 28 Dec 2026 04:58:57 GMT",
-    "source": "더팩트",
-    "domain": "news.tf.co.kr",
-    "thumb": "https://img.tf.co.kr/article/home/2026/12/28/202692501798433690.png"
-  },
-  {
-    "title": "‘국밥’ 요구 시달린 아이유, 신곡 댓글창도 막았다",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hb1dEcEtFcTlFVS02eDlxdFpWcWZ5bjVJcHJNUjFTeEE0bDNFZzAwYnQ2OFBXT0Zjdm9FMHdQamJ2LUVPVkJNcVpKdkptbGc4ZkpiVWt4T0VLX0I3bEHSAWNBVV95cUxPU1VNaWR5TVhGMDNwV2pMRUk1SWpMdGZ1SW55NzVFZF9tVmMyWk9IZ2JaZDd4eUNuTkhKRnFGc2xYWFQ3MkstWTByQ0stdU9QX2lVVkdQdHhYVHdtM1lwX1pXTjA?oc=5",
-    "pubDate": "Mon, 28 Dec 2026 01:21:00 GMT",
-    "source": "스포츠경향",
-    "domain": "news.google.com",
-    "thumb": null
-  },
-  {
-    "title": "아이유, 신곡 '굿 걸 레시피' 티저…통조림 광고 패러디",
-    "link": "https://www.news1.kr/entertain/music/6399796",
-    "pubDate": "Mon, 28 Dec 2026 00:43:45 GMT",
-    "source": "뉴스1",
-    "domain": "news1.kr",
-    "thumb": "https://i3n.news1.kr/system/photos/2026/12/28/8283079/high.jpg"
-  },
-  {
-    "title": "뉴진스 혜인·해린 2인 체제로 복귀…아이유도 내년 정규 6집 발매",
-    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099402",
-    "pubDate": "Mon, 28 Dec 2026 00:30:34 GMT",
-    "source": "전남일보|진일보",
-    "domain": "jnilbo.com",
-    "thumb": "https://cdn.jnilbo.com/news/photo/202612/90000099402_640560_2944.jpg"
-  },
-  {
-    "title": "논 한복판에 '로봇' 아이유‥신곡 기대감 고조",
-    "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003505_37012.html",
-    "pubDate": "Sun, 27 Dec 2026 22:33:39 GMT",
-    "source": "MBC 뉴스",
-    "domain": "imnews.imbc.com",
-    "thumb": "https://image.imnews.imbc.com/replay/2026/nwtoday/article/__icsFiles/afieldfile/2026/12/28/today_20261228_073134_2_19_Large.jpg"
-  },
-  {
-    "title": "아이유, 신곡 '릴스 테니스' 침대 위 티저 공개…컴백 분위기 달아오른다",
-    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095491",
-    "pubDate": "Sun, 20 Dec 2026 15:37:00 GMT",
-    "source": "전남일보|진일보",
-    "domain": "jnilbo.com",
-    "thumb": "https://cdn.jnilbo.com/news/photo/202612/90000095491_635547_2625.jpg"
+    "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
+    "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1",
+    "pubDate": "Wed, 30 Dec 2026 01:45:58 GMT",
+    "source": "스포츠동아",
+    "domain": "sports.donga.com",
+    "thumb": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/30/135289501.1.jpg"
   }
 ]
